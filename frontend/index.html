@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>DevTask Tracker</title>
+
+  <!-- estilos -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header>
+    <h1>DevTask Tracker</h1>
+    <p>Gestión de tareas técnicas con MongoDB y Express</p>
+  </header>
+
+  <main>
+
+    <!-- formulario -->
+    <section>
+      <h2>Nueva tarea</h2>
+
+      <form id="taskForm" novalidate>
+
+        <div>
+          <label for="titulo">Título</label>
+          <input
+            type="text"
+            id="titulo"
+            name="titulo"
+            placeholder="Título de la tarea"
+            required
+          >
+        </div>
+
+        <div>
+          <label for="descripcion">Descripción</label>
+          <textarea
+            id="descripcion"
+            name="descripcion"
+            placeholder="Descripción de la tarea"
+            rows="3"
+          ></textarea>
+        </div>
+
+        <div>
+          <label for="tecnologia">Tecnología</label>
+          <select id="tecnologia" name="tecnologia">
+            <option value="JS">JavaScript</option>
+            <option value="Java">Java</option>
+            <option value="Python">Python</option>
+            <option value="C#">C#</option>
+            <option value="Other">Otra</option>
+          </select>
+        </div>
+
+        <div>
+          <label for="estado">Estado</label>
+          <select id="estado" name="estado">
+            <option value="pending">Pendiente</option>
+            <option value="done">Completada</option>
+          </select>
+        </div>
+
+        <div>
+          <button type="submit">Guardar tarea</button>
+        </div>
+
+      </form>
+    </section>
+
+    <section>
+      <h2>Listado de tareas</h2>
+      <div id="tasks" aria-live="polite">
+      </div>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>

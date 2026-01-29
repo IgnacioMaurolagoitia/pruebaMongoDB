@@ -1,0 +1,153 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Ubuntu, sans-serif;
+  background: linear-gradient(135deg, #0f172a, #020617);
+  color: #e5e7eb;
+  min-height: 100vh;
+  padding: 30px;
+}
+
+header, footer {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 2.4rem;
+  margin-bottom: 6px;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+
+  -webkit-background-clip: text;
+
+  background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+header p {
+  color: #9ca3af;
+}
+
+main {
+  max-width: 900px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 25px;
+}
+
+section {
+  background: rgba(255, 255, 255, 0.04);
+  padding: 20px;
+  border-radius: 14px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.4);
+}
+
+section h2 {
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  color: #e5e7eb;
+}
+
+form div {
+  margin-bottom: 14px;
+}
+
+label {
+  font-size: 0.85rem;
+  color: #cbd5f5;
+}
+
+input[type="text"],
+textarea,
+select {
+  width: 100%;
+  margin-top: 6px;
+  padding: 9px 10px;
+  border-radius: 8px;
+  border: none;
+  background: #020617;
+  color: #e5e7eb;
+  outline: none;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: 2px solid #38bdf8;
+}
+
+input[type="checkbox"] {
+  margin-right: 6px;
+}
+
+button {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  background: linear-gradient(90deg, #38bdf8, #818cf8);
+  color: #020617;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(56, 189, 248, 0.35);
+}
+
+#tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  background: #020617;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.15s ease, background 0.15s ease;
+}
+
+.task:hover {
+  transform: translateY(-2px);
+  background: #020617cc;
+}
+
+.task strong {
+  font-size: 0.95rem;
+}
+
+.task button {
+  width: auto;
+  padding: 6px 10px;
+  background: #ef4444;
+  color: white;
+  font-size: 0.75rem;
+}
+
+.task button:hover {
+  box-shadow: 0 0 12px rgba(239, 68, 68, 0.6);
+}
+
+footer {
+  margin-top: 25px;
+  color: #9ca3af;
+  font-size: 0.8rem;
+}
+
+@media (max-width: 800px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+}
